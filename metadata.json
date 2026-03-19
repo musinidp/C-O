@@ -1,0 +1,5 @@
+{
+  "name": "Railway Document Analyzer",
+  "description": "Extracts train date, section, and speed restrictions from Caution Orders and correlates them with Gradient Charts using Gemini AI.",
+  "requestFramePermissions": []
+}
